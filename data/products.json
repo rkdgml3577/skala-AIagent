@@ -1,0 +1,10 @@
+[
+  {"id": "cancer-A", "name": "든든암보험A", "category": "cancer", "base_premium": 38000, "desc": "암 진단·수술·입원 보장. 소액암 포함."},
+  {"id": "cancer-B", "name": "실속암보험B", "category": "cancer", "base_premium": 29000, "desc": "주요 암 진단금 중심의 보급형."},
+  {"id": "health-B", "name": "실손의료비B", "category": "health", "base_premium": 18000, "desc": "입원·통원 의료비 실손 보상."},
+  {"id": "life-C", "name": "평생종신보험C", "category": "life", "base_premium": 72000, "desc": "사망보험금 중심 종신 보장."},
+  {"id": "driver-D", "name": "안심운전자보험D", "category": "driver", "base_premium": 15000, "desc": "교통사고 변호사·벌금·형사합의금 보장."},
+  {"id": "dental-E", "name": "환한치아보험E", "category": "dental", "base_premium": 22000, "desc": "충치·보철·임플란트 치과 치료비 보장."},
+  {"id": "child-F", "name": "아이사랑어린이보험F", "category": "child", "base_premium": 33000, "desc": "어린이 질병·상해·입원 종합 보장."},
+  {"id": "pension-G", "name": "100세연금보험G", "category": "pension", "base_premium": 90000, "desc": "노후 연금 수령 중심의 저축성 보험."}
+]
